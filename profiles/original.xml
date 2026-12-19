@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Profile>
+  <Name>Minecraft Bedrock 1.26.71.1 / package 1.26.7101.0 — shared item cooldown timer</Name>
+  <Process>Minecraft.Windows</Process>
+  <TargetSha256>8d9be19a58716ce402234cb84feafcc87ff34ba4264506ef08e80f699df8cdad</TargetSha256>
+  <ExpectedRva>0x799b870</ExpectedRva>
+  <Pattern>48 89 91 38 03 00 00 C3 CC CC CC CC CC CC CC CC 55 41 57 41 56</Pattern>
+  <Replacement>48 C7 81 38 03 00 00 00 00 00 00 C3</Replacement>
+</Profile>

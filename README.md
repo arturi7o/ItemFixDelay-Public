@@ -18,3 +18,8 @@
     .\tests\run.ps1
 
 Готовый EXE находится в `bin\ItemDelayFix.exe`. Тесты используют отдельный тестовый процесс.
+
+## Ссылки
+
+- [Релизы Onix Compatible Appx](https://github.com/OnixClient/onix_compatible_appx/releases)
+- [Discord разработчика](https://discord.com/users/509424078415724555)

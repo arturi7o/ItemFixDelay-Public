@@ -15,9 +15,6 @@
 Нужны Windows x64 и .NET Framework 4.7.2.
 
     .\build.ps1
-    .\tests\run.ps1
-
-Готовый EXE находится в `bin\ItemDelayFix.exe`. Тесты используют отдельный тестовый процесс.
 
 ## Ссылки
 
